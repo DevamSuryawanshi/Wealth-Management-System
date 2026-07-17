@@ -50,17 +50,27 @@ const features = [
     desc: "Key lessons from Buffett's 1998–2017 letters with Indian market context, filtered for your type.",
     accent: "#D4AF37",
   },
-  {
-    href: "/warren-buffett-methodology",
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" /><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-      </svg>
-    ),
-    title: "Buffett Methodology",
-    desc: "Analyze any company using Warren Buffett\u2019s 4 tenets \u2014 Business, Management, Financial \u0026 Value.",
-    accent: "#D4AF37",
-  },
+ {
+  href: "/warren-buffett-methodology",
+  icon: (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+      <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+    </svg>
+  ),
+  title: "Buffett Methodology",
+  desc: "Analyze any company using Warren Buffett’s 4 tenets — Business, Management, Financial & Value.",
+  accent: "#D4AF37",
+},
 ];
 
 const typeAccents = {
